@@ -2,7 +2,6 @@
 
 # 👋 Hi, I'm Mustakim Ali
 
-//### 💻 Full-Stack Developer 
 ### ⚙️ Software Engineering Enthusiast
 ### 🤖 Exploring Machine Learning Applications
 ### 🎓 AIUB '26 | American International University-Bangladesh
@@ -33,9 +32,8 @@
 
 # 🎯 Current Focus
 
-* 💻 Full-Stack Web Development
-* ⚡ Next.js & NestJS
-* 🗄️ PostgreSQL, MySQL & Oracle Database
+* 💻 Full-Stack Web Development With MERN 
+* 🗄️ MySQL & Oracle Database
 * 🤖 Machine Learning
 * 📊 Data Analytics
 * 🖥️ Systems Programming
@@ -51,14 +49,13 @@
 
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
 <img src="https://img.shields.io/badge/Assembly-555555?style=for-the-badge"/>
-
-</p>
 
 ---
 
