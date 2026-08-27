@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Mustakim Ali
 
-### 💻 Full-Stack Developer 
+//### 💻 Full-Stack Developer 
 ### ⚙️ Software Engineering Enthusiast
 ### 🤖 Exploring Machine Learning Applications
 ### 🎓 AIUB '26 | American International University-Bangladesh
