@@ -58,7 +58,7 @@
 <img src="https://img.shields.io/badge/Assembly-555555?style=for-the-badge"/>
 
 ---
-
+<!--
 ## Frontend Development
 
 <p align="center">
@@ -89,6 +89,7 @@
 </p>
 
 ---
+-->
 
 ## Tools & Software
 
@@ -122,7 +123,7 @@
 # 📂 Featured Areas
 
 ### 🌐 Full-Stack Development
-Next.js • NestJS • PHP • PostgreSQL • MySQL • Oracle Database • REST APIs  
+• PHP •JavaScript • MySQL • Tailwind CSS • Oracle Database  
 
 ### 🤖 Machine Learning
 Classification • Regression • Model Evaluation • Data Preprocessing  
@@ -131,7 +132,7 @@ Classification • Regression • Model Evaluation • Data Preprocessing
 EDA • Statistical Modeling • Data Visualization • Analytics  
 
 ### 🖥️ Systems Programming
-C • C++ • Java • Assembly Language  
+C • C++ • Java • Assembly Language • C#
 
 ### 🎮 Graphics Programming
 OpenGL • Graphics Simulation • Interactive Applications  
