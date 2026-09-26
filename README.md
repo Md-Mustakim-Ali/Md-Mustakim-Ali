@@ -3,7 +3,9 @@
 # 👋 Hi, I'm Mustakim Ali
 
 ### 💻 Aspiring Software Engineer | Full-Stack Web Developer
+
 ### ⚙️ Software Engineering Enthusiast
+
 ### 🎓 AIUB '26 | American International University-Bangladesh
 
 <p align="center">
@@ -23,31 +25,31 @@
 
 # 🚀 About Me
 
-🎓 Computer Science & Engineering student at American International University-Bangladesh (AIUB)  
-📅 Expected Graduation: 2026  
-💻 Aspiring Software Engineer focused on Full-Stack Web Development  
-🌐 Building responsive and user-friendly web applications  
-⚙️ Developing backend systems and RESTful APIs with Node.js & Express.js  
-🗄️ Working with MySQL, PostgreSQL, and Oracle Database  
-🤖 Exploring Machine Learning and Intelligent Systems  
-📊 Interested in Data Science, Analytics, and Model Evaluation  
-🖥️ Experienced with Systems Programming and Computer Graphics  
-⚡ Continuously learning and building practical software solutions  
+🎓 Computer Science & Engineering student at American International University-Bangladesh (AIUB)
+📅 Expected Graduation: 2026
+💻 Aspiring Software Engineer focused on Full-Stack Web Development
+🌐 Building responsive and user-friendly web applications
+⚙️ Developing backend systems and RESTful APIs with Node.js & Express.js
+🗄️ Working with MySQL, MongoDB, PostgreSQL, and Oracle Database
+🤖 Exploring Machine Learning and Intelligent Systems
+📊 Interested in Data Science, Analytics, and Model Evaluation
+🖥️ Experienced with Systems Programming and Computer Graphics
+⚡ Continuously learning and building practical software solutions
 
 ---
 
 # 🎯 Current Focus
 
-- 💻 Full-Stack Web Development
-- 🟢 Node.js & Express.js
-- 🔗 REST API Development
-- 🎨 Responsive Web Design
-- 🗄️ MySQL & Oracle Database
-- ⚛️ MERN Stack Development
-- 🤖 Machine Learning
-- 📊 Data Analytics
-- 🖥️ Systems Programming
-- 🎮 OpenGL Graphics Programming
+* 💻 Full-Stack Web Development
+* 🟢 Node.js & Express.js
+* 🔗 REST API Development
+* 🎨 Responsive Web Design
+* 🗄️ MySQL, MongoDB, PostgreSQL & Oracle Database
+* ⚛️ MERN Stack Development
+* 🤖 Machine Learning
+* 📊 Data Analytics
+* 🖥️ Systems Programming
+* 🎮 OpenGL Graphics Programming
 
 ---
 
@@ -93,7 +95,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres"/>
 
 <img src="https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 
@@ -108,7 +110,9 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
 
 <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge"/>
 
 </p>
@@ -119,52 +123,54 @@
 
 ### 🌐 Web Development
 
-- HTML5
-- CSS3
-- JavaScript
-- DOM Manipulation
-- Responsive Web Design
-- Tailwind CSS
-- PHP
-- Node.js
-- Express.js
-- RESTful APIs
+* HTML5
+* CSS3
+* JavaScript
+* DOM Manipulation
+* Responsive Web Design
+* Tailwind CSS
+* PHP
+* Node.js
+* Express.js
+* RESTful APIs
 
 ### 🗄️ Database Systems
 
-- MySQL
-- PostgreSQL
-- Oracle Database
-- Relational Database Design
-- SQL
+* MySQL
+* MongoDB
+* PostgreSQL
+* Oracle Database
+* Relational Database Design
+* SQL
+* NoSQL
 
 ### 🤖 Machine Learning
 
-- Data Preprocessing
-- Classification
-- Regression
-- Model Evaluation
-- Feature Engineering
-- Explainable Machine Learning
+* Data Preprocessing
+* Classification
+* Regression
+* Model Evaluation
+* Feature Engineering
+* Explainable Machine Learning
 
 ### 📊 Data Science
 
-- Exploratory Data Analysis
-- Statistical Modeling
-- Data Visualization
-- Data Analytics
-- R Programming
-- RStudio
+* Exploratory Data Analysis
+* Statistical Modeling
+* Data Visualization
+* Data Analytics
+* R Programming
+* RStudio
 
 ### 🖥️ Systems & Graphics
 
-- C
-- C++
-- Java
-- C#
-- Assembly Language
-- OpenGL
-- Computer Graphics
+* C
+* C++
+* Java
+* C#
+* Assembly Language
+* OpenGL
+* Computer Graphics
 
 ---
 
@@ -172,16 +178,16 @@
 
 <div align="center">
 
-| Area | Technologies |
-|------|--------------|
-| 🌐 Full-Stack Development | HTML • CSS • JavaScript • PHP • Node.js • Express.js |
-| 🔗 API Development | REST APIs • Express.js • Postman |
-| 🎨 Frontend | HTML • CSS • JavaScript • Tailwind CSS • Responsive Design |
-| 🗄️ Databases | MySQL • PostgreSQL • Oracle |
-| 🤖 Machine Learning | Python • Scikit-learn • Model Evaluation |
-| 📊 Data Science | R • RStudio • EDA • Data Visualization |
-| 🖥️ Systems Programming | C • C++ • Java • C# • Assembly |
-| 🎮 Computer Graphics | OpenGL • Graphics Programming |
+| Area                      | Technologies                                               |
+| ------------------------- | ---------------------------------------------------------- |
+| 🌐 Full-Stack Development | HTML • CSS • JavaScript • PHP • Node.js • Express.js       |
+| 🔗 API Development        | REST APIs • Express.js • Postman                           |
+| 🎨 Frontend               | HTML • CSS • JavaScript • Tailwind CSS • Responsive Design |
+| 🗄️ Databases             | MySQL • MongoDB • PostgreSQL • Oracle                      |
+| 🤖 Machine Learning       | Python • Scikit-learn • Model Evaluation                   |
+| 📊 Data Science           | R • RStudio • EDA • Data Visualization                     |
+| 🖥️ Systems Programming   | C • C++ • Java • C# • Assembly                             |
+| 🎮 Computer Graphics      | OpenGL • Graphics Programming                              |
 
 </div>
 
@@ -201,3 +207,4 @@
 📊 Data Processing & Analytics
         ↓
 🤖 Intelligent Software Solutions
+```
