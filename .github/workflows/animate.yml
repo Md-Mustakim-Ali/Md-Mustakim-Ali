@@ -15,6 +15,9 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       # 1. Animated Contribution Snake (Dark & Light Mode)
       - name: Generate GitHub Contribution Snake
         uses: Platane/snk/svg-only@v3
@@ -26,7 +29,8 @@ jobs:
 
       # 2. 3D Isometric Contribution City (Animated + Night Rainbow)
       - name: Generate 3D Contribution Graph
-        uses: yoshi389111/github-profile-3d-contrib@v0.8.0
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: Md-Mustakim-Ali
@@ -35,8 +39,8 @@ jobs:
       - name: Collect Generated SVGs
         run: |
           mkdir -p dist
-          cp profile-3d-contrib/profile-night-rainbow.svg dist/
-          cp profile-3d-contrib/profile-green-animate.svg dist/
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/ || true
+          cp profile-3d-contrib/profile-green-animate.svg dist/ || true
 
       # 4. Publish cleanly to the 'output' branch (keeps main spotless)
       - name: Push to output branch
